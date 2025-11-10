@@ -1,0 +1,40 @@
+
+// Ejemplo 1: Producto
+class Producto
+{
+    public string Nombre = "Laptop";      
+    private string Codigo = "A1B2C3";     
+    protected double Precio = 1500;        
+}
+
+// Ejemplo 2: Usuario
+class Usuario
+{
+    public string Nombre = "Lucía";
+    private string Contraseña = "12345";
+    protected string Rol = "Administrador";
+}
+
+// Ejemplo 3: Empleado
+class Empleado
+{
+    public string Nombre = "Carlos";
+    private string Id = "EMP001";
+    protected double Salario = 2000;
+}
+
+// Ejemplo 4: Banco
+class Banco
+{
+    public string Nombre = "Banco Central";
+    private double Saldo = 50000;
+    protected double Interes = 3.5;
+}
+
+// Ejemplo 5: Cuenta
+class Cuenta
+{
+    public string Titular = "Laura";
+    private string NroCuenta = "0011223344";
+    protected string Tipo = "Ahorros";
+}
