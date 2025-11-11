@@ -30,8 +30,9 @@ class Animal {
     int patas;
 }
 
-// ----------------- Creacion de objetos -----------------
-public class Main {
+// Objetos 
+
+public class Objetos {
     public static void main(String[] args) {
         Persona persona1 = new Persona();
         persona1.nombre = "Carlos";

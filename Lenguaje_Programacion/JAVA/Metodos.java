@@ -1,6 +1,7 @@
 package JAVA;
 
-// ----------------- Métodos con parámetros -----------------
+// Metodos con parametros 
+
 class Calculadora {
     public int sumar(int a, int b) {
         return a + b;
@@ -23,9 +24,10 @@ class Calculadora {
     }
 }
 
-// ----------------- Métodos sin parámetros y con retorno -----------------
+// Metodos sin parametros y con retorno 
+
 class Persona {
-    private String nombre = "Lucía";
+    private String nombre = "Lucia";
     private int edad = 25;
 
     public String obtenerNombre() {
@@ -41,7 +43,7 @@ class Persona {
     }
 
     public String obtenerMensaje() {
-        return "Hola desde un método";
+        return "Hola mundo";
     }
 
     public boolean obtenerEstado() {
@@ -49,14 +51,15 @@ class Persona {
     }
 }
 
-// ----------------- Métodos sin parámetros y sin retorno -----------------
+// Metodos sin parametros y sin retorno 
+
 class Sistema {
     public void saludar() {
-        System.out.println("¡Hola!");
+        System.out.println("Hola");
     }
 
     public void iniciar() {
-        System.out.println("Iniciando sistema...");
+        System.out.println("Iniciando al sistema");
     }
 
     public void detener() {
@@ -64,10 +67,10 @@ class Sistema {
     }
 
     public void reiniciar() {
-        System.out.println("Reiniciando sistema...");
+        System.out.println("Reiniciando el sistema");
     }
 
     public void mostrarInfo() {
-        System.out.println("Mostrando información...");
+        System.out.println("Mostrando informacion");
     }
 }

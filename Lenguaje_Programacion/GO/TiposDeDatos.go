@@ -1,27 +1,29 @@
 package ejemplos
 
-// --------- Númericos ---------
+// Numericos 
+
 var edad int = 25
 var precio float64 = 19.99
 var cantidad int = 100
 var temperatura float64 = -5.5
 var altura float64 = 1.75
 
-// --------- Texto (string) ---------
+// Texto (string) 
 var nombre string = "Carlos"
 var mensaje string = "Bienvenido a Go"
-var pais string = "México"
-var ciudad1 string = "Bogotá"
-var saludo string = "¡Hola Mundo!"
+var pais string = "Mexico"
+var ciudad1 string = "Bogota"
+var saludo string = "Hola mundo"
 
-// --------- Booleanos ---------
+// Booleanos 
 var activo bool = true
 var aprobado bool = false
 var encendido bool = true
 var disponible bool = false
 var visible bool = true
 
-// --------- Estructuras (JSON) ---------
+// Json
+
 type Persona struct {
 	Nombre string
 	Edad   int
@@ -52,9 +54,9 @@ var persona = Persona{Nombre: "Ana", Edad: 28}
 var producto = Producto{ID: 1, Nombre: "Laptop", Precio: 1500}
 var usuario = Usuario{Usuario: "admin", Activo: true}
 var coche = Coche{Marca: "Toyota", Modelo: "Yaris"}
-var ciudad = Ciudad{Nombre: "Bogotá", Pais: "Colombia"}
+var ciudad = Ciudad{Nombre: "Bogota", Pais: "Colombia"}
 
-// --------- Binarios ---------
+//  Binarios 
 var datos = []byte{10, 20, 30}
 var imagen = make([]byte, 1024)
 var clave = []byte("secreto")

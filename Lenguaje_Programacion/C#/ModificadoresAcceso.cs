@@ -2,16 +2,16 @@
 // Ejemplo 1: Producto
 class Producto
 {
-    public string Nombre = "Laptop";      
+    public string Nombre = "Asus";      
     private string Codigo = "A1B2C3";     
-    protected double Precio = 1500;        
+    protected double Precio = 2000.15;        
 }
 
 // Ejemplo 2: Usuario
 class Usuario
 {
-    public string Nombre = "Lucía";
-    private string Contraseña = "12345";
+    public string Nombre = "Mariana";
+    private string Contrasena = "12345";
     protected string Rol = "Administrador";
 }
 
@@ -19,7 +19,7 @@ class Usuario
 class Empleado
 {
     public string Nombre = "Carlos";
-    private string Id = "EMP001";
+    private string Id = "1075228306";
     protected double Salario = 2000;
 }
 
@@ -28,7 +28,7 @@ class Banco
 {
     public string Nombre = "Banco Central";
     private double Saldo = 50000;
-    protected double Interes = 3.5;
+    protected double Intereses = 3.5;
 }
 
 // Ejemplo 5: Cuenta

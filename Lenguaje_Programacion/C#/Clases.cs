@@ -1,4 +1,4 @@
-using System;
+
 
 // 1. Clase Calculadora
 class Calculadora
@@ -15,8 +15,8 @@ class Calculadora
 // 2. Clase Persona
 class Persona
 {
-    private string nombre = "Lucía";
-    private int edad = 25;
+    private string nombre = "Danna";
+    private int edad = 17;
     private string pais = "Colombia";
 
     public string ObtenerNombre() { return nombre; }
@@ -32,48 +32,29 @@ class Sistema
 
     public void Iniciar() { Console.WriteLine("Sistema iniciado"); }
     public void Detener() { Console.WriteLine("Sistema detenido"); }
-    public void MostrarInfo() { Console.WriteLine("Nombre: " + NombreSistema + ", Versión: " + Version); }
+    public void MostrarInfo() { Console.WriteLine("Nombre: " + NombreSistema + ", Version: " + Version); }
 }
 
 // 4. Clase Banco
 class Banco
 {
+    public string NombreBanco = "Bancolombia";
     private double saldo = 1000;
-    public string NombreBanco = "MiBanco";
-
-    public void Depositar(double cantidad) 
-    { 
-        saldo += cantidad;
-        Console.WriteLine("Depósito realizado: " + cantidad);
-    }
-
-    public void Retirar(double cantidad) 
-    { 
-        saldo -= cantidad;
-        Console.WriteLine("Retiro realizado: " + cantidad);
-    }
 
     public void MostrarSaldo() 
     { 
-        Console.WriteLine("Saldo actual: " + saldo); 
+        Console.WriteLine("Banco: " + NombreBanco + ", Saldo: " + saldo); 
     }
 }
 
 // 5. Clase Alumno
 class Alumno
 {
-    private string nombre;
-    private int edad;
-    public string Curso;
+    private string nombre = "Emily";
+    private string curso = "Programacion";
 
-    public Alumno(string nombre, int edad, string curso)
-    {
-        this.nombre = nombre;
-        this.edad = edad;
-        this.Curso = curso;
+    public void Presentarse() 
+    { 
+        Console.WriteLine("Hola, soy " + nombre + " del curso " + curso); 
     }
-
-    public void Presentarse() { Console.WriteLine("Hola, soy " + nombre); }
-    public void CumplirAños() { edad++; Console.WriteLine(nombre + " ahora tiene " + edad + " años"); }
-    public string ObtenerNombre() { return nombre; }
 }

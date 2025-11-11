@@ -29,8 +29,8 @@ class Libro
 // este sirve para mostrar atributos de texto, numerico y booleano
 class Estudiante
 {
-    public string Nombre = "Carlos";
-    public int Edad = 20;
+    public string Nombre = "Camilo";
+    public int Edad = 23;
     public double Promedio = 4.3;
     public bool Graduado = false;
 }

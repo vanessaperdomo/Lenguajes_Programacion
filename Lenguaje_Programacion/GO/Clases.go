@@ -17,60 +17,38 @@ func (p *Persona) Presentarse() {
 type Coche struct {
     Marca  string
     Modelo string
-    Color  string
 }
 
 func (c *Coche) MostrarInfo() {
-    fmt.Println("Coche:", c.Marca, c.Modelo, "Color:", c.Color)
+    fmt.Println("Coche:", c.Marca, c.Modelo)
 }
 
-// 3. Libro
+// 3. Libro 
 type Libro struct {
-    Titulo    string
-    Autor     string
-    Editorial string
+    Titulo string
+    Autor  string
 }
 
 func (l *Libro) MostrarDetalles() {
-    fmt.Println("Libro:", l.Titulo, "- Autor:", l.Autor, "Editorial:", l.Editorial)
+    fmt.Println("Libro:", l.Titulo, " Autor:", l.Autor)
 }
 
-// 4. Producto
+// 4. Producto 
 type Producto struct {
-    Nombre    string
-    Precio    float64
-    Categoria string
+    Nombre string
+    Precio float64
 }
 
 func (p *Producto) MostrarProducto() {
-    fmt.Println("Producto:", p.Nombre, "Precio:", p.Precio, "Categoría:", p.Categoria)
+    fmt.Println("Producto:", p.Nombre, "Precio:", p.Precio)
 }
 
-// 5. Animal
+// 5. Animal 
 type Animal struct {
     Especie string
     Patas   int
-    Color   string
 }
 
 func (a *Animal) MostrarAnimal() {
-    fmt.Println("Animal:", a.Especie, "Patas:", a.Patas, "Color:", a.Color)
-}
-
-func main() {
-    // Crear objetos y llamar metodos
-    persona := Persona{Nombre: "Lucía", Edad: 25, Ciudad: "Bogotá"}
-    persona.Presentarse()
-
-    coche := Coche{Marca: "Toyota", Modelo: "Corolla", Color: "Rojo"}
-    coche.MostrarInfo()
-
-    libro := Libro{Titulo: "Go Básico", Autor: "Juan Pérez", Editorial: "Editorial X"}
-    libro.MostrarDetalles()
-
-    producto := Producto{Nombre: "Laptop", Precio: 1500, Categoria: "Electrónica"}
-    producto.MostrarProducto()
-
-    animal := Animal{Especie: "Perro", Patas: 4, Color: "Marrón"}
-    animal.MostrarAnimal()
+    fmt.Println("Animal:", a.Especie, "Patas:", a.Patas)
 }

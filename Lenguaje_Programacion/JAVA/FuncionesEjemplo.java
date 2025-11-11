@@ -7,7 +7,7 @@ public class FuncionesEjemplo {
     }
 
     public void saludar() {
-        System.out.println("¡Hola Mundo!");
+        System.out.println("Hola mundo");
     }
 
     public boolean esPar(int num) {
@@ -20,15 +20,6 @@ public class FuncionesEjemplo {
 
     public String mensaje(String nombre) {
         return "Hola " + nombre;
-    }
-
-    public static void main(String[] args) {
-        FuncionesEjemplo f = new FuncionesEjemplo();
-        System.out.println(f.sumar(5, 3));
-        f.saludar();
-        System.out.println(f.esPar(10));
-        System.out.println(f.multiplicar(4, 5));
-        System.out.println(f.mensaje("Laura"));
     }
 }
 

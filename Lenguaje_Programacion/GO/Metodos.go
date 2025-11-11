@@ -5,7 +5,8 @@ import (
 	"math"
 )
 
-// ----------------- Métodos con parámetros -----------------
+// Metodos con parametros 
+
 type Calculadora struct{}
 
 func (c Calculadora) Sumar(a, b int) int {
@@ -28,7 +29,8 @@ func (c Calculadora) Potencia(baseNum, exponente float64) float64 {
 	return math.Pow(baseNum, exponente)
 }
 
-// ----------------- Métodos sin parámetros y con retorno -----------------
+// Metodos sin parametros y con retorno 
+
 type Persona struct {
 	nombre string
 	edad   int
@@ -47,22 +49,23 @@ func (p Persona) ObtenerPais() string {
 }
 
 func (p Persona) ObtenerMensaje() string {
-	return "Hola desde un método"
+	return "Hola mundo"
 }
 
 func (p Persona) ObtenerEstado() bool {
 	return true
 }
 
-// ----------------- Métodos sin parámetros y sin retorno -----------------
+// Metodos sin parametros y sin retorno 
+
 type Sistema struct{}
 
 func (s Sistema) Saludar() {
-	fmt.Println("¡Hola!")
+	fmt.Println("Hola, buenos dias")
 }
 
 func (s Sistema) Iniciar() {
-	fmt.Println("Iniciando sistema...")
+	fmt.Println("Iniciando al sistema")
 }
 
 func (s Sistema) Detener() {
@@ -70,11 +73,11 @@ func (s Sistema) Detener() {
 }
 
 func (s Sistema) Reiniciar() {
-	fmt.Println("Reiniciando sistema...")
+	fmt.Println("Reiniciando el sistema")
 }
 
 func (s Sistema) MostrarInfo() {
-	fmt.Println("Mostrando información...")
+	fmt.Println("Mostrando informacion")
 }
 
 

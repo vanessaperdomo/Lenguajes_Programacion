@@ -1,19 +1,19 @@
 
-// NUMERICOS
+// Numericos
 int edad = 25;
 double precio = 19.99;
 int cantidad = 100;
 double temperatura = -5.5;
 double altura = 1.75;
 
-// TEXTO
+// Texto
 string nombre = "Carlos";
-string mensaje = "Bienvenido a C#";
-string pais = "México";
-string ciudad1 = "Bogotá";
-string saludo = "¡Hola Mundo!";
+string mensaje = "Bienvenido";
+string pais = "España";
+string ciudad1 = "Madrid";
+string saludo = "Hola";
 
-// BOOLEANOS
+// Booleanos
 bool activo = true;
 bool aprobado = false;
 bool encendido = true;
@@ -25,9 +25,9 @@ var persona = new { Nombre = "Ana", Edad = 28 };
 var producto = new { Id = 1, Nombre = "Laptop", Precio = 1500 };
 var usuario = new { Usuario = "admin", Activo = true };
 var coche = new { Marca = "Toyota", Modelo = "Yaris" };
-var ciudad = new { Nombre = "Bogotá", Pais = "Colombia" };
+var ciudad = new { Nombre = "Bogota", Pais = "Colombia" };
 
-// BINARIO / BYTES
+// Binarios / Bytes
 byte[] datos = new byte[] { 10, 20, 30 };
 byte[] imagen = new byte[1024];
 byte[] clave = System.Text.Encoding.UTF8.GetBytes("secreto");

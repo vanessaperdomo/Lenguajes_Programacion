@@ -10,7 +10,7 @@ type Producto struct {
 // ejemplo 2
 type Usuario struct {
 	Nombre     string
-	contraseña string
+	contrasena string
 	_rol       string
 }
 

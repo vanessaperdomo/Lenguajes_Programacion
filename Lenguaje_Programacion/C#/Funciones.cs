@@ -6,7 +6,7 @@ class FuncionesEjemplo
     }
 
     public void Saludar() {
-        Console.WriteLine("¡Hola Mundo!");
+        Console.WriteLine("Hola Mundo");
     }
 
     public bool EsPar(int num) {

@@ -41,16 +41,16 @@ class Program
     static void Main()
     {
         // 1. Objeto Persona
-        Persona persona1 = new Persona { Nombre = "Lucía", Edad = 25 };
+        Persona persona1 = new Persona { Nombre = "Natalia", Edad = 25 };
 
         // 2. Objeto Coche
         Coche coche1 = new Coche { Marca = "Toyota", Modelo = "Corolla" };
 
         // 3. Objeto Libro
-        Libro libro1 = new Libro { Titulo = "C# Básico", Autor = "Juan Pérez" };
+        Libro libro1 = new Libro { Titulo = "C# Basico", Autor = "Juan Perez" };
 
         // 4. Objeto Producto
-        Producto producto1 = new Producto { Nombre = "Laptop", Precio = 1500 };
+        Producto producto1 = new Producto { Nombre = "Asus", Precio = 2000.15 };
 
         // 5. Objeto Animal
         Animal animal1 = new Animal { Especie = "Perro", Patas = 4 };

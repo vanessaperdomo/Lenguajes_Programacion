@@ -13,13 +13,13 @@ class Calculadora
 // Metodos sin parametros y con retorno
 class Persona
 {
-  private string nombre = "Lucía";
+  private string nombre = "Maria";
   private int edad = 25;
 
   public string ObtenerNombre() { return nombre; }
   public int ObtenerEdad() { return edad; }
   public string ObtenerPais() { return "Colombia"; }
-  public string ObtenerMensaje() { return "Hola desde un método"; }
+  public string ObtenerMensaje() { return "ingreso exitoso"; }
   public bool ObtenerEstado() { return true; }
 }
 
@@ -28,8 +28,8 @@ class Persona
 class Sistema
 {
     public void Saludar() { Console.WriteLine("¡Hola!"); }
-    public void Iniciar() { Console.WriteLine("Iniciando sistema..."); }
+    public void Iniciar() { Console.WriteLine("Iniciando sistema"); }
     public void Detener() { Console.WriteLine("Sistema detenido"); }
-    public void Reiniciar() { Console.WriteLine("Reiniciando sistema..."); }
-    public void MostrarInfo() { Console.WriteLine("Mostrando información..."); }
+    public void Reiniciar() { Console.WriteLine("Reiniciando sistema"); }
+    public void MostrarInfo() { Console.WriteLine("Mostrando informacion"); }
 }

@@ -17,7 +17,7 @@ class Coche {
     int velocidadMaxima;
 
     void mostrarInfo() {
-        System.out.println("Coche: " + marca + " " + modelo + ", velocidad máxima: " + velocidadMaxima + " km/h");
+        System.out.println("Coche: " + marca + " " + modelo + ", velocidad maxima: " + velocidadMaxima + " km/h");
     }
 }
 
@@ -28,7 +28,7 @@ class Libro {
     int paginas;
 
     void mostrarDetalles() {
-        System.out.println(titulo + " de " + autor + ", " + paginas + " páginas.");
+        System.out.println(titulo + " de " + autor + ", " + paginas + " paginas.");
     }
 }
 
